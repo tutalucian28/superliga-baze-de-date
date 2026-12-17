@@ -1,0 +1,3 @@
+# Copiaza acest fisier ca "db.config" si scrie parola ta de PostgreSQL.
+# db.config NU se urca pe GitHub (e in .gitignore).
+Host=localhost;Port=5432;Database=superliga;Username=postgres;Password=PAROLA_TA
