@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+
+# datele de conectare (contin parola) nu se urca pe GitHub
+db.config
